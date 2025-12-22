@@ -5,19 +5,17 @@
   "main": "index.js",
   "scripts": {
     "run:bad": "ts-node src/1-naive-slop.ts",
-    "run:good": "ts-node src/2-robust-pro.ts"
+    "run:good": "ts-node src/6-efficient-pipeline.ts"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "dependencies": {
     "@google/generative-ai": "^0.24.1",
-    "dotenv": "^17.2.3",
-    "node-fetch": "^2.7.0"
+    "dotenv": "^17.2.3"
   },
   "devDependencies": {
     "@types/node": "^25.0.2",
-    "@types/node-fetch": "^2.6.13",
     "ts-node": "^10.9.2",
     "typescript": "^5.9.3"
   }

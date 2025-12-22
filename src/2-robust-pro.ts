@@ -7,14 +7,7 @@
  * 3. Chain of Thought: Forces the AI to explain 'reasoning' before deciding.
  * 4. Token Optimized: Short user prompts, strict schema.
  */
-import fetch from "node-fetch";
-if (!global.fetch) {
-  (global as any).fetch = fetch;
-  (global as any).Headers = (fetch as any).Headers;
-  (global as any).Request = (fetch as any).Request;
-  (global as any).Response = (fetch as any).Response;
-}
-import { GoogleGenerativeAI, SchemaType, Schema } from "@google/generative-ai";
+import { GoogleGenerativeAI, Schema, SchemaType } from "@google/generative-ai";
 import * as dotenv from "dotenv";
 dotenv.config();
 
